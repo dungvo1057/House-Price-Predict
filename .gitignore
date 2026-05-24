@@ -1,0 +1,17 @@
+# Model đã commit lên repo (nén compress=3, rf.pkl ~58MB < 100MB GitHub cho phép)
+# nên KHÔNG ignore webapp/models/ nữa — app load thẳng, khỏi train lại trên cloud.
+
+# CatBoost training logs (sinh ra khi chạy train.py)
+catboost_info/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
